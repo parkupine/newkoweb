@@ -1,3 +1,74 @@
 * {
-    background-color: black;
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+
+    /* colour scheme */
+
+    --textcolour: #dbdbdb;
+    --highlight: #a566b1;
+    --backgroundcolour: #1a1a1a;
+    --backgroundcolouraccent: #00000080;
+
+}
+
+html {
+    font-family: system-ui, sans-serif;
+    color: var(--textcolour);
+    background-color: var(--backgroundcolour);
+    background-image: url(assets/images/blurrywallpaper.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: fit;
+}
+
+body {
+    /* padding: 10px; */
+    padding: 0.5em;
+    background-color: var(--backgroundcolouraccent);
+    position: relative;
+    max-width: 64em;
+    /* remove this for a full-width layout */
+    margin: 0 auto;
+    /* centers the layout */
+}
+
+header {
+    font-size: 50px;
+    padding: 0 0 14px 0;
+}
+
+header nav {
+    /* font-size: 15px; */
+    font-size: 0.3em;
+}
+
+header h1 {
+    font-size: 1em;
+    white-space: nowrap;
+    font-style: normal;
+    text-decoration: none;
+}
+
+a,
+a:visited,
+a:hover {
+    color: var(--highlight);
+    text-decoration: none;
+}
+
+h2 {
+    font-size: 1em;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 0.3em;
+}
+
+p {
+    max-width: 60ch;
+    /* limits character length to 60 characters */
+    margin-bottom: .6em;
+}
+
+svg {
+    fill: var(--highlight);
 }
